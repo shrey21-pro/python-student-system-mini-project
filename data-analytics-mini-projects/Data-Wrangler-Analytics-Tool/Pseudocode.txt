@@ -1,0 +1,15 @@
+UNPACK immutable configuration tuple
+SPLIT raw text into rows
+FOR each row:
+    SPLIT fields and strip whitespace
+    NORMALIZE name and email
+    VALIDATE non-negative integer age
+    STORE valid parsed record
+CREATE a sorted name list and demonstrate list methods
+CREATE a valid-email name list with a list comprehension
+CREATE unique email-domain set
+FIND banned domains by set intersection
+FIND allowed domains by set difference
+CREATE name-to-age dictionary for valid email records
+CREATE over-25 boolean dictionary with a dictionary comprehension
+PRINT labeled summaries by iterating dictionary items

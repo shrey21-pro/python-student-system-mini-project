@@ -1,0 +1,30 @@
+{
+    "1285": {
+        "identity": [
+            "1285",
+            "1207",
+            "2007 07 12"
+        ],
+        "name": "Jackk",
+        "department": "AIML",
+        "contact": {
+            "address": "KPG",
+            "email": "e1@nomail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    }
+}

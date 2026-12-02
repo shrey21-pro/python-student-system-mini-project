@@ -1,0 +1,8 @@
+Unit 2 Algorithm Design
+1. Read the multiline raw data and split it into individual non-empty rows.
+2. Split every row into name, email, and age fields; strip whitespace, title-case names, and lowercase email addresses.
+3. Convert age to a non-negative integer; skip malformed rows.
+4. Build and sort a names list, demonstrate list edits, and use a list comprehension to keep names with valid email addresses.
+5. Extract unique email domains into a set and compare it with the banned-domain set using intersection and difference.
+6. Build a name-to-age dictionary from valid-email rows and use a dictionary comprehension to mark ages over 25.
+7. Print labeled cleaning, list, set, and dictionary summaries.

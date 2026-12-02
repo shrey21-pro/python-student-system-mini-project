@@ -1,0 +1,5 @@
+Unit 2 Verification Report
+1. Python compilation: Passed.
+2. Script execution: Completed and printed all four labeled sections (configuration, string cleaning, list processing, set processing, and dictionary summary).
+3. Data checks: Mixed case and whitespace were normalized, the missing-email row was excluded from valid-email names, duplicate names remained in the source list, and the blocked.test domain was identified.
+4. Method checks: Script uses split, strip, lower, title, append, remove, sort, tuple unpacking/count/index, set intersection/difference, and dictionary items/comprehensions.
